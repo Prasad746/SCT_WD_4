@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fastodo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- Sidebar -->
+<div class="sidebar">
+<h2>📌 Let's Do</h2>
+
+<ul id="lists"></ul>
+<button id="newListBtn">+ New List</button>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+<div class="header">
+<h2 id="Welcome">What's Your Plan Today 📋
+</h2>
+<h2 id="greeting"></h2>
+<p id="today"></p>
+</div>
+
+<!-- Filters -->
+<div class="controls">
+<input type="text" id="searchInput" placeholder="🔍 Search">
+
+<select id="filterStatus">
+<option value="all">All</option>
+<option value="active">Active</option>
+<option value="completed">Completed</option>
+</select>
+</div>
+
+<!-- Add -->
+<div class="todo-input">
+<input type="text" id="taskInput" placeholder="✍️ Add task">
+
+<div class="input-group">
+<span>📅</span>
+<input type="date" id="taskDate">
+</div>
+
+<div class="input-group">
+<span>⏰</span>
+<input type="time" id="taskTime">
+</div>
+
+<select id="taskPriority">
+<option value="low">🟢 Low</option>
+<option value="medium">🟡 Medium</option>
+<option value="high">🔴 High</option>
+</select>
+
+<button id="addTaskBtn">Add</button>
+</div>
+
+<ul id="taskList"></ul>
+
+<p id="emptyState">No tasks</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
